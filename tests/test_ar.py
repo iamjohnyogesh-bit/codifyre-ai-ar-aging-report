@@ -90,7 +90,7 @@ class ArTest(unittest.TestCase):
 
     def test_dashboard(self):
         page = render(self.data)
-        for m in ("Codifyre AI", 'id="theme-toggle"', "body.light", "Collector worklist", "try{localStorage"):
+        for m in ("Codifyre AI", 'id="theme-toggle"', "body.dark", "Collector worklist", "classList.toggle('dark')"):
             self.assertIn(m, page)
 
     def test_cli_end_to_end(self):
